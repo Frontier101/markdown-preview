@@ -1,0 +1,19 @@
+*{
+  box-sizing: border-box;
+  touch-action: none;
+}
+
+@supports(scrollbar-gutter: stable){
+  html{
+    scrollbar-gutter: stable;
+  }
+}
+
+body{
+  height: 100vh;
+  margin:0;
+  background-color:beige;
+}
+#root{
+  max-height: 100vh;
+}

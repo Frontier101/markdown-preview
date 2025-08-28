@@ -1,0 +1,44 @@
+/* disable user select when dragging and element */
+.disable-user-select{
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* styles */
+h1, h2{
+  text-decoration: underline;
+}
+table{
+  margin-bottom: 1rem;
+}
+blockquote{
+  display: inline-block;
+  color: grey;
+  margin-left: 5rem;
+}
+blockquote::before{
+  margin-right: .3rem;
+  content : '|';
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+tr, td, th{
+  border:1.5px solid #000;
+  padding: .2rem;
+  text-align: center;
+}
+pre, code{
+  background-color: antiquewhite;
+}
+pre{
+  padding:.5rem .8rem;
+}
+img{
+  width:30rem;
+}
+textarea:focus{
+  outline: .1px solid #000;
+}
+.img-container{
+  text-align: center;
+}
